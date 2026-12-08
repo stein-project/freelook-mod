@@ -1,0 +1,14 @@
+key.categories.steinfreelook=Freelook
+key.steinfreelook.look=Freelook
+steinfreelook.restricted=El Freelook está desactivado en %s
+steinfreelook.section.look=Freelook
+steinfreelook.activation=La tecla
+steinfreelook.activation.hold=Mantén para mirar alrededor
+steinfreelook.activation.toggle=Pulsa para activar y desactivar
+steinfreelook.view=Cámara
+steinfreelook.view.back=Tercera persona, detrás
+steinfreelook.view.front=Tercera persona, delante
+steinfreelook.view.keep=Mantener la vista actual
+steinfreelook.invertPitch=Invertir arriba y abajo
+steinfreelook.hideCrosshair=Ocultar la mira mientras miras alrededor
+steinfreelook.smoothReturn=Regreso suave

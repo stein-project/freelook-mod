@@ -1,0 +1,16 @@
+{
+  "id": "steinfreelook",
+  "name": "Freelook",
+  "version": "0.1.0",
+  "author": "X4vieer",
+  "description": "Hold a key and the camera turns around you while you keep facing and walking the same way; let go and the view is yours again. Only the view moves: where you look, aim and walk, and what the server sees, stay as they were.",
+  "entry": "dev.xavier.stein.freelook.SteinFreelook",
+  "loader": "0.2.0",
+  "mixins": [
+    "steinfreelook.mixins.json"
+  ],
+  "features": [
+    "freelook"
+  ],
+  "source": "https://github.com/Stein-Project/freelook-mod/releases/latest/download/steinmods.json"
+}

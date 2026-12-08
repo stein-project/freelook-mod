@@ -1,0 +1,14 @@
+key.categories.steinfreelook=Freelook
+key.steinfreelook.look=Freelook
+steinfreelook.restricted=Freelook is turned off on %s
+steinfreelook.section.look=Freelook
+steinfreelook.activation=The key
+steinfreelook.activation.hold=Hold to look around
+steinfreelook.activation.toggle=Press to turn on and off
+steinfreelook.view=Camera
+steinfreelook.view.back=Third person, behind
+steinfreelook.view.front=Third person, in front
+steinfreelook.view.keep=Keep the current view
+steinfreelook.invertPitch=Invert up and down
+steinfreelook.hideCrosshair=Hide the crosshair while looking around
+steinfreelook.smoothReturn=Smooth return
